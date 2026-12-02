@@ -120,15 +120,5 @@ Resultados en imágenes sintéticas (no sustituyen a las pruebas con la cámara 
 - **Juego:** reglas del Fruit Ninja clásico en 1 jugador (3 fallos o bomba = fin), partida cronometrada en 2 jugadores, bombas, combos (3+ frutas en 0,4 s), dificultad creciente, fruta partida según el ángulo real del corte con salpicadura, récord en archivo.
 - **Robustez:** predicción lineal de la posición durante 2 frames perdidos, mapas de distorsión precalculados, tracker a media resolución.
 
-## Bibliografía
-
-1. Z. Zhang, "A flexible new technique for camera calibration", *IEEE TPAMI*, 22(11), 2000.
-2. S. Garrido-Jurado et al., "Automatic generation and detection of highly reliable fiducial markers under occlusion", *Pattern Recognition*, 47(6), 2014.
-3. N. Otsu, "A threshold selection method from gray-level histograms", *IEEE Trans. SMC*, 9(1), 1979.
-4. S. Suzuki, K. Abe, "Topological structural analysis of digitized binary images by border following", *CVGIP*, 30(1), 1985.
-5. D. Douglas, T. Peucker, "Algorithms for the reduction of the number of points required to represent a digitized line", *Cartographica*, 10(2), 1973.
-6. G. Bradski, "The OpenCV Library", *Dr. Dobb's Journal*, 2000.
-
-## Uso de asistentes de IA
-
-Se ha utilizado un asistente de IA (Claude, de Anthropic) como apoyo en la redacción de la propuesta y en la implementación del código. *(Completar con el detalle exacto, tal como pide el enunciado.)*
+Uso de asistentes de IA
+Se ha utilizado un asistente de IA (Claude, de Anthropic) como apoyo en la implementación del código.
