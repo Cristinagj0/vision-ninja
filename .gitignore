@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+output/*
+!output/.gitkeep
+data/highscore.json
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+Imágenes usadas: 23
+Resolución: 1280x720
+RMS: 0.5142 px
+Matriz intrínseca K:
+[[803.986   0.    639.702]
+ [  0.    796.261 348.247]
+ [  0.      0.      1.   ]]
+Coeficientes de distorsión (k1 k2 p1 p2 k3):
+[-0.00937  0.15698 -0.00388  0.01434 -0.15985]
+Error por imagen (px):
+  calib_00.png: 0.474
+  calib_01.png: 0.693
+  calib_02.png: 0.378
+  calib_03.png: 0.756
+  calib_04.png: 0.540
+  calib_05.png: 0.384
+  calib_06.png: 0.445
+  calib_07.png: 0.410
+  calib_08.png: 0.500
+  calib_09.png: 0.318
+  calib_10.png: 0.595
+  calib_11.png: 0.315
+  calib_12.png: 0.857
+  calib_13.png: 0.693
+  calib_14.png: 0.434
+  calib_15.png: 0.700
+  calib_16.png: 0.217
+  calib_17.png: 0.580
+  calib_18.png: 0.251
+  calib_19.png: 0.427
+  calib_20.png: 0.320
+  calib_21.png: 0.386
+  calib_22.png: 0.530
